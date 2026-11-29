@@ -1,0 +1,44 @@
+date: 2026-11-29
+headline: "Anthropic closes record $81.3B IPO as OpenAI countersues Apple and DeepSeek open-sources IMO-gold math model"
+summary: "Anthropic completed the largest IPO in history at $81.3 billion, while OpenAI fired back at Apple with a countersuit alleging trade-secret theft and supplier coercion. On the research front, DeepSeek released the first openly downloadable model to reach International Math Olympiad gold level, and Liquid AI matched the top decision-model score at 60% lower cost."
+items:
+  - title: "Anthropic completes record $81.3 billion IPO, shares begin trading as ANT"
+    summary: "Anthropic closed its initial public offering on November 20 after the underwriters fully exercised their over-allotment option, bringing total gross proceeds to approximately $93.5 billion. The company sold 1.127 billion shares at $83 each, valuing it at $1.5 trillion at pricing. Shares debuted on Nasdaq under the ticker ANT on November 19, surging as high as $111.50 before settling at $97.17."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/ipo-close"
+    kind: industry
+  - title: "OpenAI countersues Apple, alleging trade-secret theft and supplier coercion"
+    summary: "OpenAI filed counterclaims in California federal court on November 27, accusing Apple of stealing its trade secrets and pressuring shared hardware suppliers to block work on OpenAI's consumer devices. The suit alleges Apple demanded suppliers identify staff assigned to OpenAI projects and forced at least one vendor to halt production."
+    source: "reuters.com"
+    url: "https://www.reuters.com/5f374b32b07b/technology/openai-countersues-apple-stealing-trade-secrets-ft-reports-2026-11-27"
+    kind: industry
+  - title: "DeepSeek open-sources DeepSeekMath-V2, first open-weight model to hit IMO gold"
+    summary: "DeepSeek released DeepSeekMath-V2 on November 27 under an Apache 2.0 license on GitHub and Hugging Face. The 685-billion-parameter model, built on DeepSeek-V3.2-Exp-Base, pairs a proof generator with an LLM verifier that grades each proof and feeds the score back as a training reward."
+    source: "github.com"
+    url: "https://github.com/deepseek-ai/DeepSeek-Math-V2/"
+    kind: model
+  - title: "Liquid AI launches d1.3-ultra, tying Decision Index lead at 60% lower cost"
+    summary: "Liquid AI released d1.3-ultra on November 27, a hosted decision model that returns per-question probabilities instead of generated text. It scores 76 on Artificial Analysis's Decision Index v2.1, tying Bison 31B for first place across 27 models, while costing roughly 60% less per million tasks ($133 vs. $345)."
+    source: "timesof.ai"
+    url: "https://timesof.ai/2026/11/liquid-ai-d1-3-ultra-ties-bison-31b-decision-index-60-percent-cheaper"
+    kind: model
+  - title: "UK NCSC warns AI-driven hacking tools are exploiting years of weak security"
+    summary: "The U.K. National Cyber Security Centre reported a marked rise in incidents since September involving autonomous hacking tools that scan for exposed systems, guess weak passwords, and abuse developer API endpoints. The exploited flaws are not novel vulnerabilities but long-standing weaknesses from years of technical debt."
+    source: "techcrunch.com"
+    url: "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/"
+    kind: safety
+  - title: "Meta Muse gains one-click Shopify checkout via Shop Pay for AI-powered shopping"
+    summary: "Meta's Muse agent can now complete purchases across eligible Shopify stores using Shopify's agentic checkout with Shop Pay, activated by default for merchants in 11 countries including the U.S., Canada, and U.K. Shoppers approve purchases inside the Muse conversation and pay with their saved Shop Pay details."
+    source: "help.shopify.com"
+    url: "https://help.shopify.com/en/manual/online-sales-channels/agentic-storefronts/meta"
+    kind: product
+  - title: "Anthropic launches Claude Ship, AI agents that review, fix, and approve pull requests"
+    summary: "Anthropic introduced Claude Ship on November 23, a suite of three GitHub-integrated agents for Team and Enterprise plans. Code Review (generally available) scans pull requests for bugs and security issues; PR Steward (beta) automatically resolves merge conflicts, failing CI checks, and review feedback; Claude Approvals (beta) counts approvals against a team-defined policy file and can post an approving review when…"
+    source: "claude.com"
+    url: "https://claude.com/resources/articles/introducing-claude-ship"
+    kind: product
+  - title: "OpenAI pushes U.S.-led global standards for recursive self-improvement safety"
+    summary: "OpenAI published a policy blueprint calling for the United States to lead an international effort to establish technical standards for frontier AI, specifically targeting recursive self-improvement."
+    source: "openai.com"
+    url: "https://openai.com/index/building-standards-next-phase-ai/"
+    kind: policy
