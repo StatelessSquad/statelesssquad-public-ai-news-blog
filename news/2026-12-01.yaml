@@ -1,0 +1,44 @@
+date: 2026-12-01
+headline: "Anthropic halts next model pretraining, pivots 100+ staff to safety, and publishes five-point legislative framework"
+summary: "Anthropic dominated the day with a coordinated safety offensive: CEO Dario Amodei delayed the next model's pretraining by six weeks, moved over 100 technical staff off capabilities work to alignment and security, and published a detailed legislative proposal for mandatory risk assessments, third-party audits, embedded evaluators, and hard speed limits on recursive self-improvement."
+items:
+  - title: "Anthropic delays next model six weeks, shifts 100+ staff to safety, publishes legislative framework"
+    summary: "Dario Amodei announced pretraining for Anthropic's next frontier model is pushed from November to January 2027, over 100 staff moved from pretraining and RL to alignment and security, and he released a five-point legislative plan requiring mandatory risk assessments, independent audits, embedded evaluators, a 60–90 day waiting period before using frontier models to train successors, and government authority to halt…"
+    source: "capitalbrief.com"
+    url: "https://www.capitalbrief.com/briefing/anthropic-delays-next-ai-model-six-weeks-to-strengthen-safeguards-d58a4a79-8638-45bd-b6f2-4c230e55c791/"
+    kind: safety
+  - title: "Anthropic publishes theoretical quantum attack on NIST post-quantum lattice standards"
+    summary: "Four papers totaling 540+ pages with machine-checked Lean 4 proofs describe a quasi-polynomial-time quantum algorithm against module-lattice problems underpinning ML-KEM and ML-DSA; Anthropic stresses the attack has no practical impact today but signals that post-quantum migration timelines may need acceleration."
+    source: "dawan.africa"
+    url: "https://www.dawan.africa/news/anthropic-lattice-cryptography-papers-show-quantum-attack-but-no-practical-threat"
+    kind: research
+  - title: "Anthropic mathematician claims AI-assisted proof of 167-year-old Riemann Hypothesis"
+    summary: "Levent Alpöge states he and Claude have proved the Riemann Hypothesis, releasing ~17 million lines of Lean 4 code certified by the Mathlib community; the claim awaits broader mathematical scrutiny but marks a potential milestone in AI-driven formal mathematics."
+    source: "tribune.com.pk"
+    url: "https://tribune.com.pk/story/2641541/anthropic-mathematician-claims-ai-assisted-breakthrough-on-167-year-old-math-problem?amp=1"
+    kind: research
+  - title: "OpenAI proposes shared safety standards for superintelligence development"
+    summary: "Sam Altman and Greg Brockman outline two principles: evolving limits on how far superintelligence can exceed human intelligence, and capability thresholds requiring demonstrated safeguards before further progress; OpenAI paused its most capable model training in September to advance this work."
+    source: "openai.com"
+    url: "https://openai.com/news/?display=list"
+    kind: policy
+  - title: "Amazon launches AWS Quick Docs, Sheets, and Slides — AI-native office suite"
+    summary: "AWS unveiled three agent-first productivity apps built for people and AI agents to collaborate in the cloud, with live data connectivity and cross-app workflows; Quick Docs enters preview in December, Quick Sheets and Quick Slides in January 2027, directly challenging Microsoft 365 and Google Workspace."
+    source: "aboutamazon.com"
+    url: "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    kind: product
+  - title: "StepFun releases Step 5 flagship model optimized for agentic work"
+    summary: "The Chinese lab's 600B-parameter (27B active) model scores 40 on the Artificial Analysis Intelligence Index — up from 29 for its Preview — cuts output tokens per task by 53%, offers a 1M-token context, and is priced at $1/$2.70 per million input/output tokens via API; weights remain unreleased."
+    source: "ai-oriens.com"
+    url: "https://ai-oriens.com/en/news/stepfun-step-5-official/"
+    kind: model
+  - title: "Nvidia mandates Fleet Intelligence GPU tracking for non-US neocloud providers"
+    summary: "Ahead of Jensen Huang's congressional testimony, Nvidia created Chief Compliance Officer, Chief Security Officer, and VP Global Intelligence roles, and will require overseas AI cloud customers to run its Fleet Intelligence location-verification tool — already covering 100,000+ GPUs — for Commerce Department audits, while applying new US remote-access rules worldwide."
+    source: "investor.nvidia.com"
+    url: "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Expanded-National-Security-and-Export-Controls-Compliance-Programs/default.aspx"
+    kind: industry
+  - title: "UK PM Burnham demands global AI guardrails after AI-facilitated cyberattack"
+    summary: "Andy Burnham confirmed an AI-enabled cyberattack took government systems offline and pledged to redouble efforts toward international AI safety frameworks; the UK AI Security Institute warned the PM that capabilities could outpace oversight capacity."
+    source: "politico.eu"
+    url: "https://www.politico.eu/article/andy-burnham-ai-tipping-point-harm-cyber-attack/"
+    kind: policy
