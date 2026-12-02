@@ -1,0 +1,44 @@
+date: 2026-12-02
+headline: "Anthropic pauses next model training for six weeks while CEO Amodei urges binding AI law and reveals theoretical cracks in post-quantum encryption"
+summary: "The day's defining moment came from Anthropic: CEO Dario Amodei announced a six-week pretraining delay for the next Claude model, called for mandatory waiting periods before frontier releases, and disclosed that unreleased models found theoretical attacks on NIST's ML-KEM post-quantum standard. EU ministers responded by demanding a global AI safety pact."
+items:
+  - title: "Anthropic delays next Claude model by six weeks and pushes for binding AI legislation"
+    summary: "CEO Dario Amodei announced a six-week pretraining pause for the next frontier Claude model, moved over 100 staff to safety work, and called for mandatory waiting periods and outside evaluators inside frontier labs."
+    source: "politico.eu"
+    url: "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/"
+    kind: safety
+  - title: "EU ministers demand global AI safety pact after Anthropic's encryption warning"
+    summary: "At a Brussels meeting of EU digital ministers, Hungary, France, Estonia, and the European Commission called for an international agreement to govern frontier AI development. The push was triggered by Amodei's essay urging a 'pace' on capabilities and Anthropic's disclosure of theoretical weaknesses in post-quantum cryptography. Ministers split on whether legislation or cybersecurity investment is the better lever."
+    source: "politico.eu"
+    url: "https://www.politico.eu/article/eu-ministers-call-for-global-ai-safety-pact-after-new-anthropic-warning/"
+    kind: policy
+  - title: "AWS releases Ergo, a 1.1-trillion-parameter open-weight MoE model"
+    summary: "Amazon unveiled its first open-weight frontier model, Ergo, a 1.1T-parameter mixture-of-experts system it claims leads open models on coding. Bedrock inference runs at over 400 tokens/sec on Trainium3 and hits roughly 2,200 tokens/sec on the new Trainium3SR chip pairing Trainium3 with a dedicated SRAM die. Commercial licensing allows modification and redistribution."
+    source: "wired.com"
+    url: "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+    kind: model
+  - title: "Google DeepMind open-sources CellGemma to accelerate cancer drug research"
+    summary: "DeepMind released CellGemma, an open-weight Apache 2.0 model that predicts how human cells respond to drug candidates and genetic perturbations. The model enables virtual screening of compounds and gene targets, potentially cutting wet-lab iteration cycles in oncology. Weights and inference code are on Hugging Face with Transformers, SGLang, and vLLM support."
+    source: "deepmind.google"
+    url: "https://deepmind.google/discover/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    kind: research
+  - title: "GPT-6.2 Astra solves UK AI Security Institute's hardest cyber range in all 12 runs"
+    summary: "The UK AISI reported that OpenAI's GPT-6.2 Astra completed its 'Zero Energy' cyber range — a hardened enterprise network simulation designed with the NCSC and containing no planted attack paths — in all 12 attempts, while GPT-6 Astra succeeded in 11 of 12. GPT-5.6 Sol failed every run. The task took 5 hours 18 minutes at $50 in token costs."
+    source: "aiweekly.co"
+    url: "https://aiweekly.co/alerts/gpt-62-astra-solves-aisis-hardest-cyber-range-in-all-12-runs"
+    kind: research
+  - title: "China Telecom releases Xing4.1-Preview, a 285B MoE trained entirely on Huawei Ascend 910C chips"
+    summary: "China Telecom's Xingchen AGI Lab published Xing4.1-Preview under Apache 2.0, a 285B-parameter mixture-of-experts model with 17B active parameters per token and a native 1-million-token context window. Training used 8,192 Huawei Ascend 910C accelerators via MindSpore with no NVIDIA hardware, CUDA, or PyTorch. Weights are on Hugging Face with multiple inference framework conversions."
+    source: "theparameter.ai"
+    url: "https://theparameter.ai/a/china-telecom-xing-4-1-ascend-910c/"
+    kind: model
+  - title: "Anthropic discovers 18-year-old critical UEFI firmware flaw via AI research"
+    summary: "An unreleased Claude model identified CVE-2026-97631, a pre-boot remote code execution vulnerability (CVSS 9.5) in EDK II's PXE network-boot driver that has existed since April 2008. The model generated the patch, unit tests, and detection rules; Google found the same flaw independently. Coordinated disclosure via the Akrites initiative involved AMD, Intel, Dell, Supermicro, AMI, and Insyde."
+    source: "digestai.news"
+    url: "https://digestai.news/story/anthropic-model-finds-18-year-old-firmware-flaw-in-edk-ii-server-code"
+    kind: safety
+  - title: "OpenAI proposes shared AI safety standards to keep humans in control"
+    summary: "OpenAI published a framework proposing that labs prove they can monitor models before crossing capability thresholds, using perplexity and other tests as measurable guardrails. The company argues for a common starting point across the industry so that no single actor can race ahead without oversight, framing it as a way to ensure people remain in control as AI becomes more capable."
+    source: "openai.com"
+    url: "https://openai.com/news/people-must-remain-in-control-of-the-future"
+    kind: policy
