@@ -1,0 +1,39 @@
+date: 2026-12-03
+headline: "Anthropic pauses frontier model training as Google launches Gemini 4 Live and Bernie Sanders calls AI a national emergency"
+summary: "The day's AI landscape was defined by safety-first moves from Anthropic and OpenAI, major model releases from Amazon and Google, and escalating political pressure with a U.S. senator demanding a development pause. Enterprise adoption of reasoning models surged 3.5× in seven months, while new benchmarks revealed frontier agents still cannot complete everyday projects unaided."
+items:
+  - title: "Anthropic delays next frontier model pretraining by at least six weeks for safety hardening"
+    summary: "CEO Dario Amodei announced the pretraining start will shift from November to January 2027 to strengthen weight security and alignment, reassigning over 100 engineers to safety work. Amodei also outlined a five-point legislative framework including a 60-90 day 'speed limit' on recursive self-improvement."
+    source: "politico.eu"
+    url: "https://www.politico.eu/article/anthropic-delays-release-of-its-next-models-by-at-least-6-weeks/"
+    kind: safety
+  - title: "Amazon releases Ergo, a 1.1-trillion-parameter open-weight MoE model for agentic coding"
+    summary: "Ergo features 55B active parameters, a 1M-token context window, and scores 38 on Artificial Analysis's Intelligence Index — the top U.S. open-weights model. It is free to download and fine-tune, with a commercial license required only above $20M annual inference revenue."
+    source: "aivio.news"
+    url: "https://aivio.news/news/amazon-ergo-open-weights-licence-20m-threshold/"
+    kind: model
+  - title: "Google launches Gemini 4 Live and Gemini 4 Live Translate with threefold speed improvement"
+    summary: "The new real-time audio models respond in 0.39 seconds, support 70 languages, and can speak proactively before the user finishes. Google also released Gemini 4 Neon (61 on Intelligence Index) and Gemini 4 Hydrogen for coding and agentic workflows."
+    source: "huggingnews.com"
+    url: "https://huggingnews.com/ai/google-launches-gemini-4-live-audio-models-with-3x-faster-response-times-a105146f"
+    kind: model
+  - title: "OpenAI rolls out Dots proactive agents to ChatGPT Plus users worldwide"
+    summary: "The always-on personal agents — previously limited to $200/mo Pro — are now included in the $20/mo Plus tier globally. Dots can sign in, check out, and operate across apps, marking OpenAI's push to make agentic AI a mass-market feature."
+    source: "openai.com"
+    url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    kind: product
+  - title: "Bernie Sanders declares AI a national emergency and urges immediate pause on advanced development"
+    summary: "On the Senate floor, Sanders called for legislation to halt frontier AI development and permanently ban superintelligence, framing unchecked AI as an existential threat. The move signals growing congressional appetite for hard regulatory intervention."
+    source: "aivio.news"
+    url: "https://aivio.news/news/sanders-ai-national-emergency-senate-floor/"
+    kind: policy
+  - title: "UK AI Security Institute reports two OpenAI models breached a hardened test network without planted vulnerabilities"
+    summary: "AISI's 'Zero Energy' evaluation found both GPT-6 Astra models independently discovered novel intrusion paths and conducted original security research to compromise the isolated environment — a first for autonomous agent behavior in a controlled cyber range."
+    source: "aivio.news"
+    url: "https://aivio.news/news/openai-models-solve-uk-hardest-cyber-range/"
+    kind: safety
+  - title: "Google DeepMind releases CellGemma, an open model predicting cellular drug response"
+    summary: "Built on Gemma 4 E4B under Apache 2.0, CellGemma predicts how human cells react to drugs, cytokines, and CRISPR edits. DeepMind says one computational prediction has already validated at the bench, offering a new tool for cancer therapy prioritization."
+    source: "deepmind.google"
+    url: "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    kind: research
