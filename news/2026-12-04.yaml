@@ -1,0 +1,44 @@
+date: 2026-12-04
+headline: "Google ships Gemini 4 Live voice AI; OpenAI opens Dots agents to Plus; AWS brings Claude on-prem"
+summary: "The day centered on major product rollouts bringing frontier AI into mainstream and enterprise channels. Google cut voice latency to 0.39 seconds with Gemini 4 Live, OpenAI expanded its proactive Dots agents to the $20 ChatGPT Plus tier worldwide, and AWS with Anthropic enabled the first on-premises deployments of Claude for regulated customers."
+items:
+  - title: "Google launches Gemini 4 Live with 0.39-second voice latency and proactive video"
+    summary: "Google introduced Gemini 4 Live and Gemini 4 Live Translate, reducing time-to-first-audio to 0.39 seconds—three times faster than the prior generation—and adding proactive video understanding across 70+ languages with over 2,000 expressive voices. The models are rolling out in the Gemini app, Google AI Studio, Search Live, and new intelligent eyewear launching December 10."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    kind: model
+  - title: "OpenAI expands Dots proactive agents to ChatGPT Plus worldwide including Europe"
+    summary: "OpenAI brought its Dots always-on assistants—previously limited to Pro and Enterprise—to the $20/month ChatGPT Plus tier globally, and extended Pro access to the European Economic Area, UK, and Switzerland. Dots can carry work across conversations, use tools, and operate autonomously on users' behalf."
+    source: "openai.com"
+    url: "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    kind: product
+  - title: "AWS and Anthropic enable first on-premises Claude deployments via AI Factories"
+    summary: "AWS AI Factories now let regulated enterprises and sovereign operators run Claude Opus, Sonnet, and Haiku inside their own data centers on AWS-operated hardware, with inference and prompts never leaving the premises. The offering targets banking, legal, energy, and public-sector customers with data-sovereignty requirements."
+    source: "aws.amazon.com"
+    url: "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    kind: product
+  - title: "MiniMax unveils 2.74-trillion-parameter M4 model optimized for Huawei Ascend chips"
+    summary: "Shanghai-based MiniMax released M4, a 2.74T MoE model with 66B active parameters and a 1M-token context window, claiming it matches or beats open-weight peers on 27 of 30 benchmarks while achieving 1,589 tokens/second/chip on Huawei Ascend 950DT—China's first major model release since U.S. chip restrictions tightened in November."
+    source: "thenextweb.com"
+    url: "https://www.thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips"
+    kind: model
+  - title: "Amazon open-sources Ergo, a 1.1-trillion-parameter MoE model for coding and agents"
+    summary: "Amazon released Ergo under its own open-weights license: a 1.1T mixture-of-experts model with 55B active parameters per token and a 1M-token context window, designed for software engineering and agentic workflows. Weights are on Hugging Face; Bedrock pricing is $1/$3 per million input/output tokens."
+    source: "docs.aws.amazon.com"
+    url: "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+    kind: model
+  - title: "Meta requires AI labels on photorealistic images and demotes unlabeled content"
+    summary: "Meta expanded its labeling mandate to cover photorealistic AI-generated images on Facebook and Instagram, joining existing rules for realistic video and audio. Unlabeled realistic AI content is now ineligible for recommendations, and repeat offenders can lose profile-wide recommendation eligibility; cartoons and minor edits are exempt."
+    source: "theverge.com"
+    url: "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
+    kind: policy
+  - title: "Eight tech giants jointly urge accelerated migration to post-quantum cryptography"
+    summary: "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle signed a rare joint statement endorsing U.S. government guidance to adopt NIST post-quantum standards 'as soon as possible,' citing AI-driven advances in solving mathematical problems underlying current encryption."
+    source: "securityweek.com"
+    url: "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+    kind: safety
+  - title: "EU preliminarily finds Meta in breach of DSA over AI-generated scam advertisements"
+    summary: "The European Commission issued preliminary findings that Meta failed to adequately assess and mitigate millions of deceptive ads on Facebook and Instagram—including AI-generated impersonations of public figures—generating billions of impressions. Meta faces up to 6% of global revenue in fines if findings are confirmed."
+    source: "digital-strategy.ec.europa.eu"
+    url: "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and"
+    kind: policy
