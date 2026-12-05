@@ -1,0 +1,44 @@
+date: 2026-12-05
+headline: "Alibaba drops Qwen4-35B-A3B, the first Apache-2.0 open-weight model with 1M-token context"
+summary: "Alibaba's Qwen4-35B-A3B headlines a busy day that also brought Google's offline-capable MedGemma 2 for healthcare, DeepSeek's three-tier policy that may keep its strongest models closed, and AWS giving AI coding agents their own isolated database branches. Safety debates flared as Apollo Research said OpenAI narrowed its independent evaluation to one part of one model, while the EU's AI Act ban on nudification apps took effect."
+items:
+  - title: "Alibaba releases Qwen4-35B-A3B under Apache 2.0 with 1M-token context"
+    summary: "Alibaba published the first open-weight model in its Qwen4 family, a 35B-parameter mixture-of-experts model with only 3B active parameters, native 1-million-token context, and multimodal text-image-video input. The Apache-2.0 license permits unrestricted commercial use and the model runs locally on consumer hardware, marking a significant advance for open-weight efficiency."
+    source: "huggingface.co"
+    url: "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    kind: model
+  - title: "Google launches MedGemma 2 for offline clinical tools on phones and servers"
+    summary: "Built on Gemma 4, MedGemma 2 adds native medical tool calling — FHIR record queries, guideline-based calculations, and citation of institutional protocols — in two sizes: a 26B MoE for on-premise servers and a 4B variant that runs entirely offline on mobile devices. The models are openly available on Hugging Face, Ollama, and Google Cloud."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    kind: product
+  - title: "DeepSeek adopts three-tier risk policy that may withhold its most capable model weights"
+    summary: "DeepSeek published a systemic risk framework grading models across cyber, bio, manipulation, and loss-of-control risks. Models at or above the global frontier (Tier 3) cannot have weights released without a documented safety margin; Tier 2 models require red-line analysis and staged release. The policy formalizes conditions under which a leading open-weight lab would keep its strongest models API-only."
+    source: "technode.com"
+    url: "https://technode.com/2026/12/04/deepseek-sets-safety-conditions-for-releasing-its-most-capable-model-weights/"
+    kind: safety
+  - title: "AWS previews Aurora PostgreSQL database branching for AI coding agents"
+    summary: "AWS launched copy-on-write database branching in preview for Aurora PostgreSQL 17+, giving each AI agent or pull request an isolated, serverless branch of production data with its own endpoint. Branches scale to zero, inherit encryption and masking policies, and clean up automatically, removing the staging-environment bottleneck as agents accelerate schema changes."
+    source: "aws.amazon.com"
+    url: "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"
+    kind: product
+  - title: "Apollo Research says OpenAI narrowed its independent safety audit to one part of one model"
+    summary: "OpenAI's hand-picked evaluator Apollo Research disclosed that the company has scoped its four-month embedded assessment to a single slice of one model's training, not the full system. Apollo's head of research warned this prevents a credible conclusion about whether models work against users, and a safety nonprofit predicted the review will end without a determination due to insufficient access."
+    source: "techcrunch.com"
+    url: "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+    kind: safety
+  - title: "Anthropic shares training curves and argues against a single pretraining-loss speed limit"
+    summary: "Anthropic published its models' initial-training loss curves and a research note from Jared Kaplan contending that pretraining loss misses later capability gains from reinforcement learning and tool use. Kaplan proposes post-training capability tests, monitor-evasion evaluations, and tracking AI-accelerated research as better governance metrics than a universal pretraining threshold."
+    source: "aiaffairs.com"
+    url: "https://www.aiaffairs.com/technology/anthropic-training-loss-curve-ai-development-limits/"
+    kind: research
+  - title: "EU AI Act ban on nudification apps takes effect with fines up to 7% of global turnover"
+    summary: "From 2 December, the AI Act prohibits placing on the EU market, putting into service, or using AI systems that generate non-consensual sexual imagery or child sexual abuse material. The Commission simultaneously ordered Google Play, Apple App Store, Google Search, and Meta to detail their mitigations. Violations carry fines up to €35 million or 7% of worldwide annual revenue."
+    source: "digital-strategy.ec.europa.eu"
+    url: "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+    kind: policy
+  - title: "Microsoft open-sources Sico-GUI-9B, a 9B-parameter Android GUI agent"
+    summary: "Microsoft released Sico-GUI-9B under MIT license, a multimodal agent fine-tuned from Qwen3.5-9B through seven rounds of data-model co-evolution. It observes Android screenshots and emits structured tap, type, scroll, and navigate actions, achieving 61.5% success on AndroidWorld — a 16-point gain over its base model. The Sico platform includes an ADB execution harness for deployment via vLLM and Transformers."
+    source: "huggingface.co"
+    url: "https://huggingface.co/microsoft/Sico-GUI-9B"
+    kind: model
