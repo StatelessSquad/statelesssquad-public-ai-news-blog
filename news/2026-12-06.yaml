@@ -1,0 +1,39 @@
+date: 2026-12-06
+headline: "Anthropic and OpenAI reveal unreleased models found cryptographic weaknesses; wave of major open-weight model releases"
+summary: "The day's defining moment was a joint disclosure from Anthropic and OpenAI that their frontier models under development identified mathematical weaknesses in widely used encryption schemes — a signal that AI is beginning to stress-test the foundations of digital security. Simultaneously, Alibaba, Amazon, MiniMax, and Google each shipped significant open-weight models, marking an acceleration in the open ecosystem."
+items:
+  - title: "Anthropic and OpenAI say unreleased models found weaknesses in internet cryptography"
+    summary: "Both labs disclosed on December 5 that researchers testing their next-generation models uncovered mathematical vulnerabilities in some encryption standards protecting online data. The companies characterized the findings as not an immediate public threat but a warning that advancing AI capabilities will increasingly probe cryptographic assumptions."
+    source: "theworldofai.org"
+    url: "https://theworldofai.org/ai-news/"
+    kind: safety
+  - title: "Alibaba releases Qwen4-35B-A3B as open weights under Apache 2.0"
+    summary: "The first model in the Qwen4 family is a 35-billion-parameter mixture-of-experts multimodal model with a 1-million-token context window, available from day one in Ollama, vLLM, and llama.cpp, giving teams a locally runnable option for long-document and coding workloads."
+    source: "richard-brooks.com"
+    url: "https://richard-brooks.com/ai-news/2026-12-05/"
+    kind: model
+  - title: "Amazon unveils Ergo, a 1.1-trillion-parameter open-weight coding and agent model"
+    summary: "Amazon's first open-weight release targets software engineering and multi-step agent tasks; the company claims Ergo outperforms GPT-5.5 on internal evaluations and is distributing it both on Bedrock and as downloadable weights."
+    source: "learnrudi.com"
+    url: "https://learnrudi.com/insights/rudi-daily-ai-news-2026-12-05.html"
+    kind: model
+  - title: "MiniMax launches M4 flagship model matching top Chinese benchmarks at half the cost"
+    summary: "The Chinese lab's 2.74-trillion-parameter natively multimodal model ties Kimi K3.1 Pro on benchmarks while running on Huawei chips; weight release is planned after safety evaluations, with API access separate from the future open release."
+    source: "trckrai.com"
+    url: "https://trckrai.com/news/2026-12-05"
+    kind: model
+  - title: "Google releases MedGemma 2 open health models for clinical tooling"
+    summary: "Built on the Gemma 4 architecture, MedGemma 2 comes in 26B MoE and smaller variants with medical tool-calling capabilities, aimed at developers building healthcare applications that run under medical supervision and can operate offline."
+    source: "citrusaiworks.com"
+    url: "https://www.citrusaiworks.com/ai-news.html"
+    kind: product
+  - title: "Baseten and Cognition each close $3 billion rounds at $30B and $78B valuations"
+    summary: "AI inference platform Baseten and coding-agent creator Cognition led a week of U.S. venture funding exceeding $9.1 billion; Baseten's Series G was co-led by Sands Capital and Altimeter with Nvidia participating, while Cognition's round was led by Founders Fund, General Catalyst, Lightspeed, Khosla, and Avenir."
+    source: "dailyainews.ai"
+    url: "https://dailyainews.ai/episodes/2026-12-05-startups/"
+    kind: industry
+  - title: "F5 acquires AI agent security startup Zenity for approximately $700 million"
+    summary: "The application security vendor is buying Zenity to combine inline traffic enforcement with agent-context awareness, marking F5's third AI security purchase in 15 months and reflecting enterprise urgency around securing autonomous AI agents."
+    source: "quantumstate.news"
+    url: "https://quantumstate.news/news/2026/12/05/f5-to-buy-ai-agent-security-company-zenity-for"
+    kind: industry
