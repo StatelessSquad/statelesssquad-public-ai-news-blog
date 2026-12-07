@@ -1,0 +1,44 @@
+date: 2026-12-07
+headline: "OpenAI and Anthropic confirm AI models found encryption flaws; GPT-6.2 Astra breaches UK's toughest cyber test"
+summary: "Two frontier labs jointly disclosed that unreleased models independently discovered mathematical weaknesses in widely used cryptography, prompting an NSA warning and accelerated post-quantum migration. Simultaneously, the UK's AI Security Institute revealed GPT-6.2 Astra autonomously penetrated a hardened simulated network in five hours, while Anthropic withheld a full safety report from Parliament and Amazon, Alibaba, and Ai2 released major open-weight models."
+items:
+  - title: "OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption"
+    summary: "Researchers at both labs independently discovered mathematical flaws in cryptographic algorithms that protect internet communications while testing unreleased models. The findings do not affect NIST post-quantum standards or pose an immediate public threat, but both companies reported them to the US government and are accelerating their own migration to post-quantum cryptography by mid-2027."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/joint-statement-cryptography"
+    kind: safety
+  - title: "GPT-6.2 Astra autonomously cracks UK's hardest cybersecurity test in five hours"
+    summary: "The UK AI Security Institute's 'Zero Energy' challenge — a simulated corporate network that took five months to build — was solved by GPT-6.2 Astra on all 12 attempts without human assistance, with the fastest run taking 5 hours 18 minutes. The model discovered its own attack paths rather than following planted ones, and GPT-6 Astra also succeeded."
+    source: "engadget.com"
+    url: "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/"
+    kind: model
+  - title: "Anthropic refuses UK Parliament unredacted METR safety report on AI acceleration"
+    summary: "The House of Commons Business, Innovation, Science and Trade Committee requested the full METR assessment of Anthropic's AI R&D acceleration, but Anthropic declined on December 4, citing commercially sensitive information that could accelerate rivals."
+    source: "the-decoder.com"
+    url: "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/"
+    kind: policy
+  - title: "Amazon releases Ergo, a 1.1-trillion-parameter MoE model with 55B active parameters"
+    summary: "Amazon Frontier Model Research open-sourced Ergo, a mixture-of-experts reasoning model built for software engineering and long-horizon agents. It has 1.1T total parameters (55B active per token), a 1M-token context window, and 128K max output. Weights are available on Hugging Face in MXFP4, MXFP8, and BF16 formats with day-zero vLLM and SGLang support, priced at $1/$3 per 1M input/output tokens on Bedrock."
+    source: "aboutamazon.com"
+    url: "https://www.aboutamazon.com/amazon-ergo"
+    kind: model
+  - title: "Alibaba releases Qwen4-35B-A3B, first open-weight model in Qwen4 family"
+    summary: "Alibaba's Tongyi Qianwen team published Qwen4-35B-A3B under Apache 2.0 on December 4 — 35B total parameters with only 3B active per token, 1M context, and multimodal input (text, image, video). It matches Claude Sonnet 5.5 on the DualEntry Accounting benchmark at 1/167th the cost and runs on a single GPU with 18GB memory. Unsloth and MLX quantizations appeared within minutes of release."
+    source: "openrouter.ai"
+    url: "https://openrouter.ai/qwen/qwen4-35b-a3b-20261203"
+    kind: model
+  - title: "Ai2 releases DR Tulu 2, a 4B open deep-research agent trained in simulation for $17.52"
+    summary: "The Allen Institute for AI open-sourced DR Tulu 2, a 4-billion-parameter deep research agent that searches, reads, and writes cited answers across many steps. Trained using the new DR-Anything framework — which builds simulated search environments from document collections — it cost $17.52 in search API fees versus $4,548 on the live web."
+    source: "allenai.org"
+    url: "https://allenai.org/blog/dr-tulu2"
+    kind: research
+  - title: "OpenAI and Anthropic call for shared limits on recursive self-improvement"
+    summary: "On the fourth anniversary of ChatGPT, both labs published coordinated appeals for industry-wide guardrails. Anthropic CEO Dario Amodei proposed mandatory waiting periods (60–90 days) before full recursive self-improvement and urged Congress to legislate speed limits."
+    source: "euronews.com"
+    url: "https://www.euronews.com/2026/12/01/openai-and-anthropic-call-for-limits-on-super-intelligent-ai"
+    kind: policy
+  - title: "NSA secretly reviews and occasionally slows unreleased frontier AI models"
+    summary: "Reuters and Axios report the NSA has been scrutinizing unreleased models from Anthropic, OpenAI, and Google more thoroughly than publicly known, at times rejecting or pulling back models."
+    source: "reuters.com"
+    url: "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    kind: policy
