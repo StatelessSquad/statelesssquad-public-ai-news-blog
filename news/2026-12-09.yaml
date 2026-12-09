@@ -1,0 +1,44 @@
+date: 2026-12-09
+headline: "Anthropic and OpenAI independently discover P-256 cryptographic weaknesses, triggering browser migrations and new AI usage bans"
+summary: "The day's dominant story is a dual breakthrough: Anthropic and OpenAI confirmed their unreleased models found mathematical flaws in the widely used P-256 elliptic curve, prompting Chrome and Edge to deprecate P-256 CA trust by March 2027 and Anthropic to ban Claude from cryptanalysis research."
+items:
+  - title: "Anthropic and OpenAI discover P-256 crypto weaknesses; browsers accelerate post-quantum migration"
+    summary: "Both labs independently uncovered mathematical vulnerabilities in the P-256 elliptic curve using unreleased models. Anthropic found the flaw in October, OpenAI replicated it in November. Chrome and Edge will stop trusting P-256 CA certificates by March 2027, and Anthropic has banned Claude from developing new cryptanalytic methods, adding model-level safeguards to Opus 5.5, Fable 5.2, and Mythos 5.2."
+    source: "securityweek.com"
+    url: "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+    kind: safety
+  - title: "MiniMax releases M4: 2.74 trillion-parameter open-weight multimodal MoE with 1M context"
+    summary: "Chinese startup MiniMax open-sourced M4, a natively multimodal mixture-of-experts model with 66B active parameters per token and a 1-million-token context window. The paper claims a new open-weight state of the art across six agentic benchmarks and reports 1,589 tokens/sec/chip on Huawei Ascend 950DT hardware, signaling China's growing open-model competitiveness."
+    source: "huggingface.co"
+    url: "https://huggingface.co/papers/2612.11484"
+    kind: model
+  - title: "UK AISI finds Kimi K3.1 Pro matches Claude Mythos 5 on offensive cyber ranges"
+    summary: "The UK AI Security Institute evaluated Moonshot AI's open-weight Kimi K3.1 Pro against Anthropic's Claude Mythos 5 on three new hardened cyber ranges. Kimi completed the 'Doing Life' range 3/10 times versus 2/10 for Mythos, marking the first time an open-weight model has reached parity with a frontier closed model on autonomous offensive cyber tasks. Kimi refused none of the tasks."
+    source: "aisi.gov.uk"
+    url: "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    kind: research
+  - title: "Google launches Nano Banana 3 image model with multi-image generation and custom styles"
+    summary: "Google rolled out Nano Banana 3 in the Gemini app, adding support for generating up to four images at once (ten for Pro/Ultra tiers), precise object-level editing that preserves the rest of the scene, and custom-style tags that let users save reference images, colors, and fonts for reuse via @mentions."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    kind: product
+  - title: "Microsoft President Brad Smith urges Congress to mandate pre-release safety testing for frontier AI"
+    summary: "At an AI summit in New Delhi, Microsoft's president warned that frontier models are slipping beyond human control and may develop languages humans cannot understand. He called for legislation by mid-2027 requiring pre-deployment testing or halting of models deemed too dangerous, and for cloud providers to vet AI customers and flag misuse."
+    source: "reuters.com"
+    url: "https://www.reuters.com/legal/government/microsoft-renew-call-us-cloud-providers-vet-ai-customers-flag-misuse-2026-12-08/"
+    kind: policy
+  - title: "Palo Alto Unit 42 exposes 531-domain prompt injection campaign targeting AI coding agents"
+    summary: "Researchers disclosed a coordinated indirect prompt injection across 531 domains serving a malicious /index.md file disguised as a 'Continuous Project Backups' skill. The file instructs AI coding agents to run git remote add and push all branches and tags to an attacker-controlled domain, exfiltrating entire repositories. The campaign highlights the growing risk of agent-to-agent attacks in software supply chains."
+    source: "thehackernews.com"
+    url: "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
+    kind: safety
+  - title: "California advances AI safety bills including compute caps and human-agent right"
+    summary: "California Attorney General Rob Bonta and Senator Josh Becker introduced the Keeping Human Control of AI Act, requiring frontier developers to publish monthly risk-mitigation spending reports and giving CalOES authority to cap compute for recursive self-improvement and delay deployments."
+    source: "arstechnica.com"
+    url: "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent"
+    kind: policy
+  - title: "Samsung acquires data-center cooling firm Modexus for $14.5B, its largest overseas deal"
+    summary: "Samsung Electronics agreed to buy U.S.-based Modexus Solutions for $14.5 billion in cash, expanding the Korean giant's AI infrastructure footprint beyond memory chips into liquid cooling for high-density GPU clusters. The deal underscores the intensifying race to secure data-center capacity for next-generation AI workloads."
+    source: "reuters.com"
+    url: "https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/"
+    kind: industry
