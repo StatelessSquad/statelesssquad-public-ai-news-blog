@@ -1,0 +1,44 @@
+date: 2026-12-10
+headline: "NSA weighs sweeping restrictions on AI-powered cryptography research as top labs pause work"
+summary: "The day's defining story is the U.S. National Security Agency considering unprecedented controls on AI-driven codebreaking, including security-clearance requirements and first-look rights at discoveries. Google, OpenAI, and Anthropic have already halted sensitive cryptography research at the NSA's request."
+items:
+  - title: "NSA proposes strict controls on AI cryptography research, top labs pause work"
+    summary: "Reuters reports the NSA is weighing the toughest U.S. restrictions on cryptographic technology since the 1990s, including requiring government security clearances for AI researchers doing sensitive cryptography work and giving the agency first look at any AI-enabled codebreaking findings."
+    source: "reuters.com"
+    url: "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    kind: policy
+  - title: "Google's Gemini business agent goes global with OpenAI and Anthropic models onboard"
+    summary: "Google expanded its Gemini agent for enterprises worldwide, embedding it across Workspace and connecting it to Microsoft 365, Salesforce, and Slack. In a first for a major cloud provider, businesses can choose Anthropic's Claude Opus 5.5 and Sonnet 5.5 today, with OpenAI models arriving next week — the agent automatically selects the best model per task."
+    source: "axios.com"
+    url: "https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic"
+    kind: product
+  - title: "Meta releases Muse Ember 1.1, cutting token costs 30% for agent and coding workloads"
+    summary: "Meta launched Muse Ember 1.1 on December 8, an efficiency-focused update to its agent-oriented model family. Early benchmarks place it at 66.5 on the BenchLeader Index (rank #34) with a listed price of $0.14 per million tokens — roughly 30% cheaper than its predecessor."
+    source: "benchleader.com"
+    url: "https://www.benchleader.com/models/muse-ember-1-1"
+    kind: model
+  - title: "Google rolls out Nano Banana 3 image model with transparency and layer support"
+    summary: "Google's new Nano Banana 3 image generation model became generally available via the Gemini API on December 8. It adds object-level editing, transparent backgrounds, and layer-based composition — features aimed at professional design and enterprise creative workflows. The model is accessible on the paid Gemini tier and marks Google's latest push to differentiate its image tooling against Midjourney and FLUX."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    kind: model
+  - title: "Anthropic launches Async Tools for Claude and debuts Claude Explore beta"
+    summary: "On December 10, Anthropic made Async Tools generally available in the Messages API and in public beta for Claude Managed Agents, allowing agents to multitask during long-running tool calls on Opus 4.8 and newer models."
+    source: "claude.com"
+    url: "https://claude.com/resources/articles/async-tools"
+    kind: product
+  - title: "Anthropic's Claude discovers dwarf planet candidate in telescope archives in five hours"
+    summary: "PhD student Nolan Koblischke prompted Claude Fable 5.2 to search for Planet 9 using archival TESS images. The model wrote its own shift-and-stack detection software, tested 25,000 orbital paths per sky patch, and found a 700–900 km candidate in the Milky Way band within hours."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    kind: research
+  - title: "California lawmakers unveil AI safety bills targeting OpenAI, Google, Meta, Anthropic"
+    summary: "On December 7, California legislators introduced a package of AI safety bills aimed at the major frontier labs, mandating risk assessments, third-party audits, and whistleblower protections for models above a compute threshold. The proposals echo the vetoed SB 1047 but narrow scope to the largest developers and add enforcement teeth."
+    source: "theverge.com"
+    url: "https://www.theverge.com/ai-artificial-intelligence/california-ai-safety-bills-2026"
+    kind: policy
+  - title: "Alibaba drops Qwen4-35B-A3B open-weights multimodal model with 1M-token context"
+    summary: "Alibaba released Qwen4-35B-A3B on December 4 under Apache-2.0, accepting text, image, and video inputs with a 1-million-token context window. The mixture-of-experts model (35B total, 3B active) ranks #133 on BenchLeader at 55.4 and costs $0.135/M tokens. Also on December 8, Alibaba launched Qwen-Audio-3.1-Understanding and the HappyWan video generation models, extending its open-weight multimodal portfolio."
+    source: "benchleader.com"
+    url: "https://www.benchleader.com/models/qwen4-35b-a3b"
+    kind: model
