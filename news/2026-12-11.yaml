@@ -1,0 +1,44 @@
+date: 2026-12-11
+headline: "OpenAI and Anthropic confirm AI models found weaknesses in internet cryptography, accelerating post-quantum migration"
+summary: "The day's defining story is the joint disclosure by OpenAI and Anthropic that their unreleased models independently discovered mathematical weaknesses in widely deployed cryptography — not in NIST's post-quantum standards — prompting both labs to pull their own PQC migration forward to H1 2027 and spurring browser vendors and the NSA to act."
+items:
+  - title: "OpenAI and Anthropic confirm AI-discovered weaknesses in internet cryptography"
+    summary: "Researchers at both labs, testing unreleased models, separately found mathematical flaws in cryptography protecting the internet today. The weaknesses are in the underlying math and have always existed; NIST's post-quantum standards (ML-KEM, ML-DSA) are unaffected. Both companies accelerated their internal PQC migration to the first half of 2027, and the NSA cited the findings in an advisory urging faster transition."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/joint-statement-cryptography"
+    kind: safety
+  - title: "Amazon releases Ergo, a 1.1-trillion-parameter open-weight MoE model"
+    summary: "Amazon unveiled its first frontier open-weights model at re:Invent — a mixture-of-experts system with 55B active parameters per token and a 1M-token context window. Ergo beats every US open model on coding benchmarks, runs at 400+ tokens/sec on Trainium3 ($1/$3 per 1M tokens on Bedrock), and hits 2,200 tokens/sec in Turbo mode on the new Trainium3SR SRAM-paired chip."
+    source: "aboutamazon.com"
+    url: "https://www.aboutamazon.com/amazon-ergo"
+    kind: model
+  - title: "Google opens 30-day pilot letting AI Ultra subscribers run Gemini 4 in seven third-party coding agents"
+    summary: "Personal Google AI Ultra subscribers can now connect their plan to Amp, fx (Vercel), Hermes Agent, omp, OpenClaw, OpenCode, and Pi, gaining a separate monthly allowance for Gemini 4 Neon, Carbon, Hydrogen, and 3.5 Flash-Lite without touching Antigravity limits. The pilot runs through January 9, 2027, and Google says feedback will shape future expansion."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    kind: product
+  - title: "OpenAI adds escalating ChatGPT interventions for persistent violence-focused conversations"
+    summary: "Working with Moonshot, OpenAI is rolling out in-chat warnings when users appear fixated on violence, automatic conversation termination when others' safety is at risk, and 24-hour account pauses if the pattern continues across chats. The system targets persistent concerning interest, not legitimate discussion of violence, and includes parent alerts for linked teen accounts."
+    source: "openai.com"
+    url: "https://openai.com/index/violence-interventions-in-chatgpt/"
+    kind: safety
+  - title: "Anthropic launches async tools on the Messages API, letting Claude keep working during long tool calls"
+    summary: "Now generally available, async tools allow applications to respond to a tool call with a 'running' status so Claude continues other work, then send the final result later. Supported on Claude Opus 4.8+ across the Messages API and in public beta for Claude Managed Agents. A new wait tool lets Claude yield when it has nothing else to do."
+    source: "platform.claude.com"
+    url: "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools"
+    kind: product
+  - title: "Meta FAIR releases Universal Brain Model, a single encoder for five brain-recording modalities"
+    summary: "Meta's new foundation model reads EEG, MEG, intracranial EEG, fMRI, and fNIRS through one shared Transformer encoder, pretrained on 113k hours of recordings. Four checkpoints (XTiny through Base) are on Hugging Face under CC BY-NC 4.0 with MIT-licensed code."
+    source: "ai.meta.com"
+    url: "https://ai.meta.com/blog/universal-brain-model/"
+    kind: research
+  - title: "US Congress folds three China-focused AI chip export bills into the FY2027 defense authorization"
+    summary: "The House and Senate NDAA drafts now include the AI Overwatch Act (congressional review of advanced chip licenses), the MATCH Act (pressuring allies to match US chipmaking-tool curbs), and the Chip Security Act (location verification on exported AI chips). The package would ban Nvidia Blackwell exports to China for 18 months and require Commerce to license remote cloud access to advanced AI chips."
+    source: "reuters.com"
+    url: "https://www.reuters.com/world/us-house-set-consider-defense-bill-with-new-china-chip-restrictions-2026-12-09/"
+    kind: policy
+  - title: "OpenAI tests Dots agent making outbound phone calls for users with mandatory AI disclosure"
+    summary: "A small group of ChatGPT users can now have their Dots agent place outbound calls — navigating phone trees, waiting on hold, handling customer service — while always identifying itself as an AI assistant. OpenAI has not committed to a broader rollout, set pricing, or detailed call-approval flows. The feature extends Dots from in-chat voice to real-world telephony."
+    source: "bloomberg.com"
+    url: "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls"
+    kind: product
