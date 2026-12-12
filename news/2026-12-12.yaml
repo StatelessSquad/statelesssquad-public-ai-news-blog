@@ -1,0 +1,44 @@
+date: 2026-12-12
+headline: "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour autonomous mode"
+summary: "The day's AI news centered on OpenAI's flagship GPT-6.3 Astra release, which adds native audio and video understanding plus a persistent mode that can work autonomously for over 24 hours."
+items:
+  - title: "OpenAI releases GPT-6.3 Astra with native audio-video understanding and persistent 24-hour mode"
+    summary: "OpenAI's new flagship model processes audio and video natively instead of via transcripts and frames, and introduces a persistent mode in Codex and the Responses API that lets the model work independently on complex tasks for up to 24 hours, testing approaches and refining results across iterations."
+    source: "theverge.com"
+    url: "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+    kind: model
+  - title: "Anthropic raises automated AI research risk to 'uncertain' as Model 7 crosses threshold"
+    summary: "Anthropic updated its Responsible Scaling Policy risk assessments, reclassifying catastrophic risk from automated AI R&D from 'low' to 'uncertain' after its internal Model 7 became the first individual model to cross the 'Automated R&D in key domains' threshold. The company acknowledges its mitigations might not reliably detect a rogue internal deployment of Model 7."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/risk-report-updates"
+    kind: safety
+  - title: "White House reviews Hoover Institution plan for $200M industry-funded AI safety institute"
+    summary: "The Trump administration is evaluating a Stanford Hoover Institution proposal for a nonprofit institute funded by tech companies (at least $200 million in year one) that would hire engineers to assess how frontier labs test their most powerful models and report confidentially to an independent board, aiming to set interim standards before Congress acts."
+    source: "politico.com"
+    url: "https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240"
+    kind: policy
+  - title: "33 advocacy groups endorse bipartisan SAFE AI Act for mandatory frontier AI rules"
+    summary: "A coalition spanning AI safety, child protection, consumer advocacy, and tech accountability groups — including Americans for Responsible Innovation, Encode, Common Sense Media, and Public Citizen — sent a letter to incoming congressional leaders urging passage of the SAFE AI Act, which would impose mandatory safety frameworks, independent evaluations, incident reporting, and emergency government authority to halt…"
+    source: "axios.com"
+    url: "https://www.axios.com/2026/12/11/exclusive-support-mounts-for-safe-ai-act"
+    kind: policy
+  - title: "Google DeepMind's CANOS models cut power-grid overloads by 31% in milliseconds"
+    summary: "DeepMind introduced CANOS-PST and CANOS-Switch, physics-constrained models that use graph neural networks and differentiable power-flow solvers to reroute electricity around bottlenecks via existing phase-shifting transformers and substation switches. In simulation on a 1,000+ substation network, CANOS-PST matched traditional optimizers at 100–1,000x speed, cutting overloads by 31%."
+    source: "deepmind.google"
+    url: "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    kind: research
+  - title: "Hitachi and Sakana AI ally on cyber defense and sovereign AI for critical infrastructure"
+    summary: "Hitachi and Japanese AI startup Sakana AI formed a strategic alliance combining Sakana's security-focused Fugu Cyber platform with Hitachi's operational-technology expertise to build AI that finds and drafts fixes for vulnerabilities in railway, energy, and factory systems — with human experts approving every fix."
+    source: "hitachi.com"
+    url: "https://www.hitachi.com/en/press/articles/2026/12/1211a/"
+    kind: industry
+  - title: "Meta's Brain Perception Decoder reconstructs video, sound, and dialogue from fMRI scans"
+    summary: "Meta unveiled a system that generates a 30-second video clip, soundtrack, and transcript from up to 30 seconds of whole-cortex fMRI data collected while volunteers watched movies. The decoder uses LTX-Video for visuals, AudioLDM for audio, and Muse Glimmer for dialogue, achieving 98% video concept and 95% audio concept accuracy on held-out data from four participants."
+    source: "aichatdaily.com"
+    url: "https://www.aichatdaily.com/ai-models/meta-s-brain-perception-decoder-rebuilds-video-sound"
+    kind: research
+  - title: "Midjourney releases V9 as default with Thinking mode, 4K upscaler, and live previews"
+    summary: "Midjourney's ninth-generation image model became the default on December 9, adding a Thinking mode for complex prompts, a 4K upscaler, support for prompts up to four times longer than V8.2, live previews that update while typing, and improved text rendering and character consistency."
+    source: "docs.midjourney.com"
+    url: "https://docs.midjourney.com/hc/en-us/articles/32199405667853"
+    kind: product
