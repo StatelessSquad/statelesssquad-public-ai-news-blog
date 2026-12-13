@@ -1,0 +1,34 @@
+date: 2026-12-13
+headline: "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour persistent coding mode"
+summary: "OpenAI's surprise flagship release dominates the day, adding native multimodal perception and hours-long autonomous coding at a fraction of rival costs. Meanwhile, Anthropic opens its proactive Duet agent to 150+ countries, Ai2 ships compact open vision models with 3D spatial reasoning, and the UK AI Security Institute publishes its first technical best-practice drafts for frontier labs."
+items:
+  - title: "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour persistent mode"
+    summary: "OpenAI released GPT-6.3 Astra on December 11 as its new flagship across ChatGPT, Codex, and the API, keeping GPT-6.2's $8/$40 per-million-token pricing while adding native audio and video tokenization and a Persistent mode that lets the model run autonomously for up to 24 hours."
+    source: "venturebeat.com"
+    url: "https://venturebeat.com/ai/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    kind: model
+  - title: "Anthropic ends Claude Duet research preview, releases proactive agent to 150+ countries"
+    summary: "Anthropic dropped the waitlist for Claude Duet on December 10, making its proactive AI agent generally available on iOS, Android, Mac, and web for Pro, Max, Ultra, and Team subscribers in over 150 countries. Duet runs on Opus 5.5, monitors connected tools like email and calendar, and picks up tasks without being asked — though it requests approval before riskier actions such as payments."
+    source: "notesfromtheterminal.com"
+    url: "https://notesfromtheterminal.com/section/models/"
+    kind: product
+  - title: "Allen Institute releases Molmo 3, open vision models with 3D spatial understanding"
+    summary: "Ai2 shipped Molmo 3 on December 12 in 4B and 8B parameter versions with fully open weights, code, and training data. The models specialize in spatial reasoning: estimating distances in meters (83% accuracy vs 62% for Gemini 4 Argon), identifying surface orientation, matching points across camera views, and drawing 3D bounding boxes. A DoPoints feature overlays step-by-step instructions with arrows on images."
+    source: "the-decoder.com"
+    url: "https://www.the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/"
+    kind: model
+  - title: "Cloudflare releases Clef 2, open-weight decision model returning probabilities"
+    summary: "Cloudflare launched Clef 2 on December 13, an Apache 2.0-licensed open-weight model built on a Qwen4 mixture-of-experts backbone that outputs structured probabilities instead of text, designed for routing, classification, and decision-making tasks."
+    source: "opentrends.io"
+    url: "https://opentrends.io/trends/ai/2026-12-13"
+    kind: model
+  - title: "California Governor Newsom orders emergency AI shutdown protocols and RSI disclosure metrics"
+    summary: "Governor Gavin Newsom signed Executive Order N-16-26 on December 13, his fifth AI order of 2026, directing state agencies to build risk-containment protocols for emergency AI shutdowns, define disclosure metrics for recursive self-improvement (RSI), and update cryptographic standards against AI and quantum threats."
+    source: "aiweekly.co"
+    url: "https://aiweekly.co/fr/ai-news-today"
+    kind: policy
+  - title: "OpenAI and Anthropic confirm unreleased models found internet cryptography weaknesses"
+    summary: "Both labs disclosed on December 12 that internal testing of unreleased models uncovered flaws in the mathematical foundations of widely deployed internet cryptography — weaknesses that have always existed but were previously unknown. In response, Anthropic updated its Usage Policy to ban Claude from developing novel cryptography attacks, with safeguards live on Opus 5.5, Fable 5.2, and Mythos 5.2."
+    source: "aibriefs.news"
+    url: "https://aibriefs.news/ai-news-today"
+    kind: safety
