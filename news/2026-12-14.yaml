@@ -1,0 +1,39 @@
+date: 2026-12-14
+headline: "OpenAI launches GPT-6.3 Astra with 24-hour persistent autonomy and native audio-video understanding"
+summary: "OpenAI's new flagship model dominated the week's AI news, introducing persistent reasoning that can work on a single task for over a day and direct multimedia processing. Meanwhile, Anthropic opened its Claude Duet agent to 150+ countries, Google released Nano Banana 3 with layer-based image editing, and both OpenAI and Anthropic disclosed cryptographic weaknesses that are accelerating post-quantum migration timelines to 2027."
+items:
+  - title: "OpenAI releases GPT-6.3 Astra with 24-hour persistent mode and native audio-video processing"
+    summary: "OpenAI's new flagship model can work autonomously on a single problem for over 24 hours and processes audio and video directly without transcripts or frame extraction. It beats Gemini 4 Neon and Claude Fable 5.2 on coding benchmarks at roughly one-tenth the cost per task, with tripled usage limits for subscribers."
+    source: "asianlite.com"
+    url: "https://asianlite.com/2026/business/openai-launches-gpt-6-3-astra-amid-anthropic-rivalry/"
+    kind: model
+  - title: "Anthropic launches Claude Duet work agent across 150+ countries without waitlist"
+    summary: "Claude Duet exited research preview with browser automation, reduced approval prompts, and Claude Code integration. The agent is now available on Pro, Max, Ultra, and Team plans globally (excluding EEA, UK, and Switzerland), marking Anthropic's push into mainstream AI-assisted work."
+    source: "testingcatalog.com"
+    url: "https://www.testingcatalog.com/anthropic-takes-claude-duet-out-of-research-preview/"
+    kind: product
+  - title: "Google releases Nano Banana 3 image model with layer editing and 8K upscaling"
+    summary: "Nano Banana 3 adds transparent backgrounds, layer decomposition, hex color and font control, and 8K upscaling while maintaining the same pricing as its predecessor. The model targets professional design workflows with granular editing capabilities."
+    source: "aibriefs.news"
+    url: "https://aibriefs.news/briefing/2026-12-13"
+    kind: model
+  - title: "OpenAI and Anthropic disclose cryptographic weaknesses, accelerate post-quantum migration to 2027"
+    summary: "Both companies independently found theoretical weaknesses in lattice-based encryption while testing unreleased models. They issued a joint statement moving their own post-quantum cryptography migration from 'several years out' to the first half of 2027, with critical systems completing sooner, and restricted internal access to the findings."
+    source: "fortune.com"
+    url: "https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/"
+    kind: safety
+  - title: "Google launches Gemini Transcribe 1 and Transcribe Live 1 for long-form and real-time speech"
+    summary: "Gemini Transcribe 1 handles prerecorded audio up to eight hours in 93 languages, while Transcribe Live 1 targets noisy phone calls and voice agents in 88 languages with sub-second latency. Both models are available via API and Vertex AI."
+    source: "testingcatalog.com"
+    url: "https://www.testingcatalog.com/google-launches-gemini-transcribe-1-and-transcribe-live-1/"
+    kind: product
+  - title: "AI models partially solve Yang-Mills Millennium Problem and claim major number theory breakthroughs"
+    summary: "Researchers using internal OpenAI and Anthropic models produced rigorous partial constructions of the Yang-Mills field, a Millennium Prize problem. Separately, an Anthropic mathematician posted unverified AI-assisted solutions to eight long-standing number theory conjectures including the Riemann hypothesis."
+    source: "quantamagazine.org"
+    url: "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
+    kind: research
+  - title: "Mistral and Morocco release open-weight real-time Darija speech model Voxtral Mini 4B"
+    summary: "The 4.4B-parameter model transcribes Moroccan Arabic with ~0.5-second latency and handles mid-sentence code-switching between Darija, French, and English. Released under Apache 2.0 on Hugging Face, it addresses a major low-resource language gap."
+    source: "aiweekly.co"
+    url: "https://aiweekly.co/ai-news-today"
+    kind: model
