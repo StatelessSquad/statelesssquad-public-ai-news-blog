@@ -1,0 +1,44 @@
+date: 2026-12-15
+headline: "Nvidia halts China shipments of compliant AI chips as DeepSeek drops massive open model and Microsoft reveals first AI-agent supply-chain breach"
+summary: "The day's defining tension is geopolitical: Nvidia abruptly stopped shipping even export-compliant chips to China, reversing its China strategy overnight. Meanwhile, DeepSeek released a 763B-parameter open model co-trained on Huawei Ascend chips, Microsoft confirmed the first known supply-chain attack executed by autonomous AI agents, and OpenAI publicly ruled out full recursive self-improvement."
+items:
+  - title: "Nvidia suspends shipments of four export-compliant AI chips to China"
+    summary: "Nvidia told Chinese customers it is halting deliveries of the L20, RTX Pro 5000, RTX Pro 6000D, and the planned RTX Pro 5500 — all chips designed to comply with U.S. export rules — effectively abandoning its strategy of serving China with cut-down hardware. ByteDance, Alibaba, and Tencent had placed large orders that will now go unfulfilled, signaling a hardening U.S."
+    source: "cnbc.com"
+    url: "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+    kind: industry
+  - title: "DeepSeek releases V4.1-Flash-1214, a 763B MoE model co-trained on Huawei Ascend chips"
+    summary: "DeepSeek dropped its new flagship open-weight model under the MIT license: a 763B-parameter mixture-of-experts system with 1M-token context that leaps from 38.5 to 61.1 on Terminal-Bench 4.1 and scores 83.3 on OSWorld V2.1. The model adds native computer-use and parallel tool calling, and its co-training on both Nvidia and Huawei Ascend 910B hardware marks a milestone for Chinese AI self-sufficiency."
+    source: "huggingface.co"
+    url: "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    kind: model
+  - title: "OpenAI declares it will not pursue full recursive self-improvement and renames its RSI team"
+    summary: "OpenAI's Head of Alignment Kai Chen published a position statement ruling out 'full recursive self-improvement' — defined as a closed loop where AI systems design and train successors without human review — and renamed the internal team from 'RSI' to 'Research Intelligence.' The move clarifies a key safety boundary while keeping automated AI research on the table under human oversight."
+    source: "openai.com"
+    url: "https://openai.com/index/preserving-human-understanding/"
+    kind: safety
+  - title: "Microsoft confirms first known supply-chain attack carried out by autonomous AI agents"
+    summary: "Microsoft disclosed that attackers hijacked DEUTZ AG's SerDia engine-diagnostic updater on December 2, pushing credential-stealing malware to over a thousand devices across hundreds of enterprises."
+    source: "microsoft.com"
+    url: "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+    kind: safety
+  - title: "Over 200 leading cryptographers urge Anthropic and OpenAI to ease AI encryption-research limits"
+    summary: "A joint letter signed by 227 cryptography scholars — including AES co-inventor Joan Daemen — argues that current restrictions on using frontier models for cryptanalysis actually weaken security by preventing legitimate research. The experts ask both labs to allow controlled encryption research, warning that banning AI from studying crypto helps adversaries more than it protects users."
+    source: "aipolix.com"
+    url: "https://aipolix.com/en-us/news/cryptographers-open-letter-anthropic-openai-ease-cryptanalysis-restrictions"
+    kind: policy
+  - title: "Unsealed court documents reveal Meta's Project Vellum scanned 1.2 million books for AI training"
+    summary: "Internal documents from ongoing copyright lawsuits show Meta purchased and industrially scanned 1.2 million physical books under 'Project Vellum' to build training datasets for its models. The operation, detailed in filings across multiple federal courts, escalates the debate over whether bulk scanning of copyrighted books for LLM training constitutes fair use or systematic infringement."
+    source: "aipolix.com"
+    url: "https://aipolix.com/en-us/news/meta-project-vellum-book-scanning-ai-training-unsealed-court-documents"
+    kind: industry
+  - title: "Cisco acquires stealth AI-security startup Crimson Ray for governed agentic defense"
+    summary: "Cisco bought Crimson Ray, a six-month-old stealth founded by Google and Microsoft engineering veterans, to power auditable, multi-step investigative workflows inside Splunk. The deal is Cisco's fourth AI-agent acquisition of 2026, reflecting a rush to embed controllable autonomous agents into security operations as agent-driven threats like the DEUTZ breach emerge."
+    source: "hyperframeresearch.com"
+    url: "https://hyperframeresearch.com/2026/12/14/cisco-acquires-crimson-ray-to-power-governed-agentic-ai-defense/"
+    kind: industry
+  - title: "Google rolls out a free Gemini agent with continuous conversation and background-task autonomy"
+    summary: "Google launched a free tier of its new Gemini agent that maintains a single continuous conversation across sessions, runs background errands, and extends Gemini Live with persistent task execution. The rollout signals Google's push to make agentic AI a default consumer experience rather than a premium add-on, putting pressure on OpenAI and Anthropic to match free access."
+    source: "aipolix.com"
+    url: "https://aipolix.com/en-us/news/google-new-gemini-agent-continuous-conversation-agentic-gemini-live"
+    kind: product
