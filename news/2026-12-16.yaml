@@ -1,0 +1,44 @@
+date: 2026-12-16
+headline: "Nvidia halts China chip shipments; Anthropic pushes embedded evaluator laws; Lyria 4 and GPT-6.3 Astra launch"
+summary: "Nvidia suspended deliveries of export-compliant AI chips to China in a major strategy reversal, while Anthropic published seven principles urging 2027 laws to embed independent safety evaluators inside frontier labs."
+items:
+  - title: "Nvidia suspends China shipments of export-compliant AI chips"
+    summary: "Nvidia told Chinese customers it is pausing deliveries of four permitted chips — including the L20, RTX Pro 5000, and RTX Pro 6000D — and cancelled planned December shipments of the new RTX Pro 5500. The move reverses Nvidia's long-standing strategy of maximizing China sales within US export rules and signals unprecedented US scrutiny of even compliant products."
+    source: "reuters.com"
+    url: "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15"
+    kind: industry
+  - title: "Anthropic proposes seven principles for laws embedding independent evaluators in frontier AI firms"
+    summary: "Anthropic published a policy framework calling for 2027 legislation that would give independent verification organizations (IVOs) employee-like access to frontier models, internal safety practices, and compute. The principles cover catastrophic risks like loss of control and automated AI R&D, require public IVO reports, and urge evaluator independence through pooled funding and licensing."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    kind: policy
+  - title: "Google DeepMind launches Lyria 4 for studio-grade music co-production"
+    summary: "Lyria 4 plans song structure before generating, builds tracks around user audio references, and enables targeted stem-level editing without full regeneration. The model produces 48 kHz stereo songs up to five minutes long and is available in Google Flow Music, the Gemini API, AI Studio, and the Gemini app for Ultra subscribers."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    kind: model
+  - title: "OpenAI releases GPT-6.3 Astra with 24-hour persistent reasoning mode"
+    summary: "GPT-6.3 Astra adds native audio and video understanding, a 1.05M-token context window, and a beta persistent reasoning mode in the Responses API that lets a single task run for up to 24 hours, iterating across tool calls and self-correction. Pricing matches GPT-6.2 Astra."
+    source: "developers.openai.com"
+    url: "https://developers.openai.com/api/docs/changelog"
+    kind: model
+  - title: "EU Parliament criminalizes AI tools designed to produce child sexual abuse material"
+    summary: "The European Parliament voted 637–2 to make it a crime — punishable by up to two years in prison — to design, adapt, acquire, possess, or distribute AI systems specifically built to generate CSAM. The directive also extends statutes of limitations for victims and requires background checks for roles involving regular contact with children."
+    source: "europarl.europa.eu"
+    url: "https://www.europarl.europa.eu/news/fr/press-room/20261210IPR49331/european-parliament-approves-new-law-to-combat-child-sexual-abuse"
+    kind: policy
+  - title: "California orders agencies to prepare emergency AI shutdown authority and recursive self-improvement caps"
+    summary: "Governor Newsom's Executive Order N-16-26 directs state agencies to develop risk-containment protocols for emergency model shutdowns and disclosure metrics for recursive self-improvement. The order itself grants no new powers; enabling legislation (AB 1 and SB 27) is pending."
+    source: "gov.ca.gov"
+    url: "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    kind: policy
+  - title: "Anthropic raises automated AI R&D risk rating to 'uncertain' in updated risk report"
+    summary: "Anthropic's December update to its August Risk Report keeps alignment risk at 'low' (up from 'very low') but revises automated AI R&D risk from 'low' to 'uncertain,' citing the substantially greater capabilities of its unreleased 'Model 7' and security concerns as models become more theft-attractive."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/risk-report-updates"
+    kind: safety
+  - title: "Cloudflare open-sources Clef 2, a Qwen4 MoE decision model"
+    summary: "Clef 2 is Cloudflare's second-generation multimodal decision model, built on a Qwen4-35B-A3B mixture-of-experts backbone with a joint schema head. It answers up to 64 typed questions about text, JSON, or images in one forward pass, runs on Workers AI and Hugging Face under Apache 2.0, and beats the first Clef on classification, reasoning, and tool-calling benchmarks."
+    source: "developers.cloudflare.com"
+    url: "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+    kind: model
