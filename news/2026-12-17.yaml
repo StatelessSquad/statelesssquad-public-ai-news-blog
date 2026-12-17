@@ -1,0 +1,44 @@
+date: 2026-12-17
+headline: "OpenAI launches GPT-6.3 Astra with native audio/video and persistent mode; California orders emergency AI shutoff authority"
+summary: "OpenAI's GPT-6.3 Astra headlines a week of major model releases, adding direct audio-video understanding and a 24-hour persistent execution mode. Simultaneously, Governor Newsom issued an executive order directing California agencies to prepare emergency shutdown powers for dangerous AI systems and caps on recursive self-improvement, while federal lawmakers advanced the bipartisan SAFE AI Act."
+items:
+  - title: "OpenAI releases GPT-6.3 Astra with native audio-video and 24-hour persistent mode"
+    summary: "OpenAI's new flagship model GPT-6.3 Astra launched on December 11, rolling out in ChatGPT, Codex, and the API for paid tiers. It understands audio and video natively without transcription, adds a persistent mode that can run tasks continuously for up to 24 hours, and maintains the same API pricing as its predecessor at $8/$40 per million tokens."
+    source: "testingcatalog.com"
+    url: "https://www.testingcatalog.com/openai-launches-gpt-6-3-astra-with-persistent-mode/"
+    kind: model
+  - title: "California Governor Newsom orders emergency AI shutoff authority and RSI caps"
+    summary: "In an executive order on December 11, Newsom directed state agencies to prepare safety standards including independent model verification, mandatory incident reporting, and state authority to order immediate shutdown of dangerous AI systems."
+    source: "gov.ca.gov"
+    url: "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+    kind: safety
+  - title: "Samsung agrees to acquire data-center cooling firm Modexus for $14.5 billion"
+    summary: "Samsung Electronics will buy Modexus, a data-center cooling technology maker critical for dense AI infrastructure, in a deal valued at approximately $14.5 billion. The acquisition aims to strengthen Samsung's position in AI hardware infrastructure and is expected to close in mid-2027 pending regulatory approval."
+    source: "dailyaibrief.com"
+    url: "https://dailyaibrief.com/newsletters/ai-funding-brief/2026-12-15-amca-raises-960-million-samsung-agrees-to-buy-modexus-for-14-5-billion-and-more-ai-funding-brief-95"
+    kind: industry
+  - title: "Google introduces Gemini Titanium, a cybersecurity-specialized model for Fairwind Beacon tier"
+    summary: "Google released Gemini Titanium on December 16, a model designed for vulnerability discovery, penetration testing, and malware reverse engineering. It targets the Fairwind Beacon tier of Google's cybersecurity program and represents a shift toward domain-specialized frontier models for high-stakes security work."
+    source: "digestai.news"
+    url: "https://digestai.news/week"
+    kind: model
+  - title: "DeepSeek updates V4.1 Flash with stronger computer-use and parallel tool calls"
+    summary: "DeepSeek V4.1 Flash 1214 launched on December 14 as an open-weight upgrade adding parallel tool calling and improved autonomous computer operation at the same API price. It scored 87.1% on the DualEntry Accounting Benchmark, ranking sixth among 35 models tested, and is available under an MIT license."
+    source: "modelhunt.ai"
+    url: "https://modelhunt.ai/latest.html"
+    kind: model
+  - title: "Meta's Mini-Frontier-Lab benchmark tests whether agents can automate AI research"
+    summary: "Meta researchers introduced Mini-Frontier-Lab on December 10, a benchmark of 29 long-horizon tasks simulating frontier model development on an 8-GPU node. Current frontier models achieve only a 3.4% pass rate, revealing a significant gap between today's AI capabilities and full recursive self-improvement."
+    source: "arxiv.org"
+    url: "https://arxiv.org/html/2612.17333"
+    kind: research
+  - title: "Shield AI acquires Echodyne for $5.3 billion and raises $2.5 billion at $28.8 billion valuation"
+    summary: "Defense AI company Shield AI agreed to acquire radar maker Echodyne for up to $5.3 billion and is raising $2.5 billion (including $1 billion Series H at a $28.8 billion post-money valuation) to fund the deal. The combined entity aims to integrate compact radar with autonomous aircraft for counter-drone and security applications across 40+ countries."
+    source: "natlawreview.com"
+    url: "https://natlawreview.com/press-releases/shield-ai-private-company-defiances-jedi-etf-agrees-acquire-echodyne-53"
+    kind: industry
+  - title: "Bipartisan SAFE AI Act introduced in House with federal safety standards and RSI limits"
+    summary: "Reps. Jacobs, Maloy, and Beyer circulated the SAFE AI Act discussion draft on December 11, proposing mandatory federal safety standards, independent model evaluations, transparency requirements for frontier AI, and government authority to halt automated AI R&D in emergencies. The bill explicitly avoids preempting stronger state laws and targets introduction in the 120th Congress."
+    source: "axios.com"
+    url: "https://axios.com/2026/12/11/exclusive-support-mounts-for-safe-ai-act"
+    kind: policy
