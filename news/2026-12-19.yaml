@@ -1,0 +1,39 @@
+date: 2026-12-19
+headline: "Anthropic unleashes hundreds of AI-generated biology conjectures with $100 million in grants for validation"
+summary: "The AI landscape shifted across multiple fronts today: Anthropic opened a $100 million grant program to test AI-discovered biology patterns, OpenAI shipped full-duplex video to millions of ChatGPT users, Google replaced its entry-level model with the faster Gemini Helium, and Meta debuted a trio of creative media models."
+items:
+  - title: "Anthropic releases Claude Conjectures with up to $100 million in research grants"
+    summary: "Anthropic published hundreds of AI-generated biological conjectures — computationally supported but experimentally unconfirmed findings — discovered by thousands of Claude agents mining public genomics data."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/conjectures"
+    kind: research
+  - title: "OpenAI launches GPT-Live-1.2 with native full-duplex video and screen sharing"
+    summary: "OpenAI rolled out GPT-Live-1.2 as the new default voice model for paid ChatGPT tiers, adding simultaneous audio, video, and screen-sharing processing. The model can see a user's camera feed or phone screen while conversing in real time, includes 15 new voices, and is available through the OpenAI API for developers building real-time multimodal applications."
+    source: "openai.com"
+    url: "https://openai.com/index/introducing-gpt-live-1-2/"
+    kind: model
+  - title: "Google debuts Gemini Helium, a faster and cheaper model for high-volume workloads"
+    summary: "Google replaced the month-old Gemini Hydrogen with Gemini Helium, a model priced at $1.50/$7.50 per million input/output tokens that matches prior intelligence scores while using 40% fewer output tokens and completing coding tasks up to twice as fast. Helium rolls out globally across the Gemini API, AI Studio, the Gemini app, Google Search AI Mode, and Workspace for Pro and Ultra subscribers."
+    source: "blog.google"
+    url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    kind: model
+  - title: "Google Research unveils Model Specializer for autonomous LLM fine-tuning by domain experts"
+    summary: "Google Research introduced Model Specializer, an experimental multi-agent system that lets scientists, clinicians, and policy analysts adapt foundation models on their own data through natural language."
+    source: "research.google"
+    url: "https://www.research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    kind: research
+  - title: "Mistral releases open-weight Mistral 5 Nano and Flash models co-trained with NVIDIA"
+    summary: "Mistral unveiled the 'NemoChonks' — Mistral 5 Nano (95B total, 7B active) and Flash (422B total, 24B active) — Mixture-of-Experts models jointly pretrained with NVIDIA through the Nemotron Coalition. Both models offer 1M-token context, strong cyber defense refusal rates, and are available under a modified MIT license with API pricing starting at $0.105/$0.30 per million tokens for Nano."
+    source: "mistral.ai"
+    url: "https://mistral.ai/news/mistral-5/"
+    kind: model
+  - title: "Meta launches Muse Video 2, Muse Image 2, and Muse Realtime Voice API"
+    summary: "Meta released a trio of creative models: Muse Video 2 generates 4–30 second videos with native audio from text, images, video, or audio references; Muse Image 2 adds stronger realism, factual accuracy, and multi-reference editing; and Muse Realtime Voice offers streaming speech-to-speech at $0.02 per connected minute with over 200 voices, all accessible via the Meta Model API and Muse Code."
+    source: "research.meta.ai"
+    url: "https://research.meta.ai/blog/muse-video2-and-image2"
+    kind: product
+  - title: "Google DeepMind proves Signal's compiled encryption secure using AlphaProof and Gemini agents"
+    summary: "DeepMind researchers used AlphaProof and Gemini-based agents to produce the first mathematical proof that Signal's compiled encryption implementation is secure, marking a milestone in applying AI to formal verification of critical cryptographic software. The proof covers the compiled binary, not just the source code, addressing a long-standing gap in supply-chain trust."
+    source: "huggingnews.com"
+    url: "https://huggingnews.com/"
+    kind: research
