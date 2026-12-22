@@ -1,0 +1,44 @@
+date: 2026-12-22
+headline: "Anthropic and OpenAI drop major model releases with new safety restrictions as Meta launches agent-to-agent coordination"
+summary: "Anthropic released Claude Opus 5.6 and Sonnet 5.6 with controversial safeguards that block AI research assistance and add cryptography protections, while OpenAI launched GPT-6.2 Cyber for cybersecurity and GPT-Ada via an invite-only Voyager program."
+items:
+  - title: "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with AI research restrictions"
+    summary: "Anthropic released two new models — Opus 5.6 for complex coding, healthcare, and legal work, and Sonnet 5.6 as the new free default — both at unchanged prices. The models include new safeguards that reroute AI research and development requests to older models, block cryptanalysis assistance, and add visual output misuse protections."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/news/introducing-claude-opus-5-6-and-claude-sonnet-5-6"
+    kind: model
+  - title: "OpenAI releases GPT-6.2 Cyber and GPT-Ada via new Voyager program"
+    summary: "OpenAI launched GPT-6.2 Cyber, a specialized model scoring 82.7% on ExploitBench Plus for finding exploits and patching bugs without source code, available to Daybreak customers."
+    source: "openai.com"
+    url: "https://openai.com/news/research/introducing-openai-voyager"
+    kind: model
+  - title: "Meta debuts Muse Network for agent-to-agent coordination and Shared Spaces"
+    summary: "Meta launched Muse Network, letting personal Muse AI agents communicate with trusted contacts' agents to compare calendars, coordinate plans, and handle follow-ups over encrypted channels. The companion Shared Spaces feature makes interactive planners, trip trackers, and mood boards collaboratively editable. Both roll out everywhere Muse is available, with WhatsApp integration coming."
+    source: "about.fb.com"
+    url: "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+    kind: product
+  - title: "Google releases Gemini Helium globally with 40% output token reduction"
+    summary: "Google launched Gemini Helium for developers, businesses, and Gemini app users worldwide. The model cuts output token usage by over 40% and accelerates coding turns, positioned as a more efficient counterpart to the flagship Gemini 4 series. Helium is available immediately on Gemini apps and APIs."
+    source: "blog.google"
+    url: "https://blog.google/technology/ai/google-gemini-helium-launch/"
+    kind: model
+  - title: "Kimi unveils K3.2 Flash with 1 million token context and native multimodal input"
+    summary: "Moonshot AI's Kimi released K3.2 Flash featuring a 1 million token context window and native image and video input support, positioning it as a long-context multimodal model for document analysis and media processing workflows. The model is accessible via Kimi's platform and API."
+    source: "moonshot.cn"
+    url: "https://www.moonshot.cn/news/kimi-k3-2-flash-launch"
+    kind: model
+  - title: "Mistral launches Voxtral 3.1 transcription and voice models"
+    summary: "Mistral AI released Voxtral 3.1, a new family of transcription and voice models with improved accuracy across languages and accents. The release includes both streaming and batch variants optimized for real-time applications like call centers, meeting assistants, and voice interfaces."
+    source: "mistral.ai"
+    url: "https://mistral.ai/news/voxtral-3-1-launch"
+    kind: model
+  - title: "Cognition acquires Zellic, its second cybersecurity startup in two months"
+    summary: "Cognition, maker of the Devin coding agent, acquired Zellic — a cybersecurity firm specializing in smart contract auditing and blockchain security — marking its second security acquisition since November. The deal strengthens Cognition's push into AI-driven vulnerability research and secure code generation."
+    source: "techcrunch.com"
+    url: "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-second-cyber-acquisition"
+    kind: industry
+  - title: "Magic cuts one-third of staff and pivots to AI safety research"
+    summary: "AI startup Magic reduced its workforce by approximately 33% and rejected a proposed $10 billion valuation, redirecting resources from frontier model development to AI alignment and safety research. The company cited a strategic shift toward solving core safety problems rather than chasing capability benchmarks."
+    source: "loruai.com"
+    url: "https://www.loruai.com/trackers/ai-funding-deals/magic-layoffs-safety-pivot"
+    kind: industry
