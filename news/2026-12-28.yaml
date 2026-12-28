@@ -1,0 +1,39 @@
+date: 2026-12-28
+headline: "OpenAI publishes manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize problem, though the result remains unverified"
+summary: "Mathematics and policy dominated the day as OpenAI's math repository surfaced manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture while the weak form passed independent machine checking. Google DeepMind switched on cryptanalysis safeguards for Gemini Carbon and Neon, the US chip-export bill cleared its final hurdle without Trump's signature, and SK hynix began mass production of HBM4E memory."
+items:
+  - title: "OpenAI publishes manuscripts claiming a full proof of the Birch and Swinnerton-Dyer conjecture"
+    summary: "OpenAI's math repository added eight manuscripts on December 25 asserting a proof of the full Birch and Swinnerton-Dyer conjecture, one of the Clay Millennium Prize problems, covering arbitrary abelian varieties over number fields."
+    source: "github.com"
+    url: "https://github.com/openai/math"
+    kind: research
+  - title: "Google DeepMind switches on cryptanalysis safeguards for Gemini Carbon and Neon"
+    summary: "DeepMind began rolling out guardrails on its newest Gemini models to block requests that aim to break widely used cryptographic schemes, weaken underlying hardness assumptions, or narrow computational-complexity gaps relevant to cryptography."
+    source: "deepmind.google"
+    url: "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    kind: safety
+  - title: "SK hynix begins mass production of 8-high 32GB HBM4E memory"
+    summary: "SK hynix completed development of its seventh-generation HBM4E and started mass production with an eight-high, 32-gigabyte stack running above 16 gigabits per second per pin. The company says the part offers more than 20 percent better power efficiency than HBM4 and is being supplied to multiple global customers for qualification, with both 8-high and 12-high variants to continue."
+    source: "news.skhynix.com"
+    url: "https://news.skhynix.com/mass-production-hbm4e"
+    kind: industry
+  - title: "Perplexity's coding agent tops two trillion tokens and adds free open-weight models"
+    summary: "Perplexity said its coding agent, launched December 17, processed more than two trillion tokens in nine days across its Mac, Windows and command-line apps. Paid subscribers can now use DeepSeek V4.1 Flash or Amazon Ergo 1.0 as the orchestrator without token charges through January 31, as the company tries to win usage through routing and its agent harness rather than a proprietary model."
+    source: "perplexity.ai"
+    url: "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    kind: product
+  - title: "Google will let any coding agent deploy apps to AI Studio for free"
+    summary: "Google AI Studio head Logan Kilpatrick said developers will soon be able to publish and host web apps on AI Studio at no cost from whatever coding agent they choose, including Antigravity, Codex, Claude Code and Open Code. The feature is in early access with no launch date or quota details yet, signaling a shift from selling model-tied creation to hosting agent-built apps regardless of the model used."
+    source: "x.com"
+    url: "https://x.com/OfficialLoganK/status/2137237622418530322"
+    kind: product
+  - title: "Mistral confirms intrusion into Vibe coding sandboxes disclosed after about 50 days"
+    summary: "Mistral AI confirmed that an unidentified third party accessed a limited number of Vibe sandboxes created on November 3 and 4, temporarily cloud workspaces used by Vibe Code and Vibe Work."
+    source: "liberation.fr"
+    url: "https://www.liberation.fr/economie/economie-numerique/le-champion-francais-de-lintelligence-artificielle-mistral-ai-victime-dune-cyberattaque-20261227_RJ4GHAD7QZELFAG5DJ5K47J3FM"
+    kind: safety
+  - title: "Trump declines to sign AI chip export bill but lets it become law in January"
+    summary: "President Trump said he will not sign the Export Controls Modernization Act of 2026, arguing it harms US-China relations, but will not veto it either, so the bipartisan measure is set to take effect automatically on January 1. The bill tightens controls on advanced AI chip exports to China, requires location verification for exported chips, and bans sales of Nvidia's Blackwell processors there."
+    source: "apnews.com"
+    url: "https://apnews.com/article/trump-china-chips-nvidia-controls-c71d4ef00d5decd2a4ab04734edd265d"
+    kind: policy
