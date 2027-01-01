@@ -1,0 +1,44 @@
+date: 2027-01-01
+headline: "Anthropic makes security its top priority for 2027, backs compute-linked legislation"
+summary: "Anthropic CEO Dario Amodei declared security the company's highest priority for 2027 — even if it slows model development — after the lab detected and blocked intrusion attempts. He also endorsed laws that would tie AI R&D compute access to verifiable security milestones, calling for an industry-wide 'Race to the Top' on defense."
+items:
+  - title: "Anthropic elevates security to top priority, backs legislation tying compute to safety milestones"
+    summary: "Dario Amodei announced on X that Anthropic is making security its number-one focus for 2027, reallocating top capabilities staff to defense after the company detected and stopped intrusion attempts this week."
+    source: "cbc.ca"
+    url: "https://www.cbc.ca/news/business/anthropic-dario-amodei-9.7478194"
+    kind: policy
+  - title: "New York's RAISE Act takes effect as first state AI safety law with 72-hour incident reporting"
+    summary: "The Responsible AI Safety and Education (RAISE) Act went into force on January 1, requiring frontier AI developers (those training above 10^26 FLOP) to register with the new DIGIT office inside the Department of Financial Services, publish safety frameworks, and report critical incidents within 72 hours. First violations carry a $1 million fine; repeat offenses reach $3 million."
+    source: "zdnet.com"
+    url: "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/"
+    kind: policy
+  - title: "River AI releases River-1-Base: a 2.66T-parameter open-weight MoE from a four-person team"
+    summary: "xAI co-founder Igor Babuschkin's startup River AI published its first model — a 2.66 trillion parameter sparse Mixture-of-Experts base model with 52.8B active parameters per token (50× sparsity), native 1M-token context, and a claimed $7.5M training cost. Weights are on Hugging Face under a permissive license requiring only that derivatives keep 'River' in their name."
+    source: "river.ai"
+    url: "https://river.ai/river-1-base"
+    kind: model
+  - title: "Alibaba launches Qwen Image 3.5 and Qwen Audio 4 as API-only services, no open weights"
+    summary: "Alibaba's Qwen team released two frontier multimodal models: Qwen-Image-3.5 (ranked #3 globally for image generation/editing with 100+ edit-round stability) and Qwen-Audio-4-TTS (#1 in English on Artificial Analysis speech benchmarks)."
+    source: "siagentnews.com"
+    url: "https://siagentnews.com/articles/alibaba-s-new-qwen-image-and-audio-models-rank-near-the-top-but-the-b0afd1.html"
+    kind: model
+  - title: "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with tighter high-risk safeguards"
+    summary: "Anthropic released its next model generation on December 21: Opus 5.6 ($4/$20 per MTok) for long-running agentic coding and knowledge work, and Sonnet 5.6 ($2/$10 per MTok) for scoped coding and enterprise workloads."
+    source: "anthropic.com"
+    url: "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    kind: model
+  - title: "OpenAI launches invite-only Voyager program with GPT-Ada for select enterprises"
+    summary: "OpenAI introduced Voyager, an invitation-only program giving a small group of companies and research organizations access to GPT-Ada — a model not available publicly — for hard engineering problems like chip design, robotics, and software engineering. Partners include AMD, Shopify, and Epic Games."
+    source: "cnbc.com"
+    url: "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html"
+    kind: product
+  - title: "Tesla demonstrates Optimus Gen 3 playing soccer fully autonomously"
+    summary: "Tesla posted the first public footage of its third-generation Optimus humanoid robot: a three-minute uncut outdoor soccer match between two units at its Palo Alto engineering headquarters. The company states all movement runs autonomously on onboard cameras and compute with no teleoperation."
+    source: "interestingengineering.com"
+    url: "https://interestingengineering.com/ai-robotics/tesla-optimus-gen-3-humanoid-robot-soccer"
+    kind: product
+  - title: "Five Democratic governors propose joint AI safety rules including shutdown powers"
+    summary: "New Jersey Governor Mikie Sherrill announced a coalition of five Democratic governors pursuing coordinated rules for the most powerful AI models."
+    source: "superobserver.ai"
+    url: "https://superobserver.ai/digest/digest-2026-12-30/"
+    kind: policy
