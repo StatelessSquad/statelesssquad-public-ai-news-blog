@@ -1,0 +1,44 @@
+date: 2027-01-02
+headline: "Grok 5 enters beta as New York's RAISE Act takes effect and Anthropic discloses two-year privacy lapse"
+summary: "The first working day of 2027 brought a frontier model launch from SpaceXSI, a record-setting open-weight release from a four-person team, and the enforcement of the first binding state AI safety law in the US — while Anthropic admitted to sharing user chat titles and location data with a fraud vendor for 30 months. Incoming House Speaker Hakeem Jeffries called for a development pause on advanced models, and Google doubled its Gemini Flash API prices."
+items:
+  - title: "SpaceXSI launches Grok 5 in beta with aggressive pricing and engineering benchmarks"
+    summary: "SpaceX Super Intelligence released Grok 5, a 1.8 trillion-parameter recurrent transformer trained on 100 trillion tokens across 220,000 NVIDIA GB300 GPUs. The model scores 60 on the Artificial Analysis Intelligence Index, leads on SpaceX and Tesla internal engineering benchmarks, and is priced at $2/M input and $6/M output (50% off during beta)."
+    source: "spacexsi.com"
+    url: "https://spacexsi.com/news/grok-5"
+    kind: model
+  - title: "River AI open-sources River-1-Base, a 2.66-trillion-parameter model built by four people in 60 days"
+    summary: "Founded by xAI co-founder Igor Babuschkin, River AI released River-1-Base, an open-weight mixture-of-experts model with 52.8B active parameters and 50.4× sparsity. Trained on 15.4T tokens at 57% MFU on 2,304 GB300 GPUs, it achieves the lowest held-out loss of any public model at roughly $7.5M total compute cost."
+    source: "river.ai"
+    url: "https://river.ai/river-1-base"
+    kind: model
+  - title: "Anthropic discloses two privacy incidents affecting Claude users for over two years"
+    summary: "Anthropic confirmed it unintentionally sent chat, project, and artifact titles — plus mobile location data in limited cases — to fraud-prevention vendor Sift from June 2024 through December 2026. A separate fraud-prevention test was also removed from Claude. CTO Rahul Patil apologized and announced a full audit of vendor data practices."
+    source: "support.claude.com"
+    url: "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+    kind: safety
+  - title: "New York's RAISE Act takes effect, requiring 72-hour AI incident reporting from six major labs"
+    summary: "The Responsible AI Safety and Education Act became enforceable on January 1, obligating OpenAI, Anthropic, Google, Meta, Microsoft, and SpaceXSI to register with the state and report critical safety incidents within 72 hours — the strictest reporting timeline in the US. A public portal for reporting suspected incidents also opened."
+    source: "dfs.ny.gov"
+    url: "https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101"
+    kind: policy
+  - title: "Incoming House Speaker Hakeem Jeffries calls for pause on advanced AI development"
+    summary: "In a Financial Times interview, Representative Hakeem Jeffries — set to become Speaker as Democrats take Congress — urged AI companies to halt work on their most advanced models until safety can be assured, citing rogue AI incidents and cybersecurity vulnerabilities. He backed mandatory independent safety testing and a ban on AI-powered surveillance."
+    source: "reuters.com"
+    url: "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/"
+    kind: policy
+  - title: "Google doubles Gemini Flash API prices as introductory period ends"
+    summary: "Effective January 1, Google raised paid-tier prices for Gemini 3.6 Flash, 3.7 Flash, and 3.8 Flash by 100%: input from $0.75 to $1.50 per million tokens, output from $3.75 to $7.50. Context caching and cache storage also doubled across all four service tiers."
+    source: "ai.google.dev"
+    url: "https://ai.google.dev/gemini-api/docs/pricing"
+    kind: product
+  - title: "OpenAI publishes 55 AI-generated mathematics and physics papers claiming major results"
+    summary: "OpenAI updated its openai/math repository with 821 manuscripts, including claimed constructions of a blow-up solution to the 3D Navier-Stokes equations, counterexamples to weak and strong cosmic censorship conjectures, and progress on the generalized Riemann hypothesis. Results were produced by an unreleased internal model using approximately 4,000 problem evaluations."
+    source: "github.com"
+    url: "https://github.com/openai/math"
+    kind: research
+  - title: "Arcee AI releases Neo-Flash and Neo-Lite open-weight base models"
+    summary: "US-based Arcee AI published two sparse mixture-of-experts base models on Hugging Face: Neo-Flash (426B total, 7.04B active parameters) and Neo-Lite (206B total, 4.07B active), both under the OpenMDW-1.1 license. Post-trained variants are planned."
+    source: "arcee.ai"
+    url: "https://arcee.ai"
+    kind: model
